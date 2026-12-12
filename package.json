@@ -1,0 +1,63 @@
+{
+  "name": "@adhir2099/dino-agents",
+  "version": "1.0.0",
+  "description": "Visual 2D AI Behavior-Tree, Utility-AI, Blackboard Memory & A* Pathfinding Sandbox built with TypeScript and PixiJS v8.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-agents",
+    "behavior-tree",
+    "game-ai",
+    "utility-ai",
+    "pathfinding",
+    "astar",
+    "pixijs",
+    "pixijs-v8",
+    "typescript",
+    "gamedev",
+    "simulation"
+  ],
+  "author": {
+    "name": "Adhir Serrano",
+    "url": "https://github.com/adhir2099"
+  },
+  "license": "MIT",
+  "homepage": "https://adhir2099.github.io/dino-agents/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adhir2099/dino-agents.git"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "build:lib": "vite build --config vite.lib.config.ts && tsc -p tsconfig.build.json",
+    "build:demo": "vite build",
+    "build": "pnpm run build:lib && pnpm run build:demo",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pixi.js": "^8.6.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.4",
+    "vitest": "^3.1.1"
+  }
+}
