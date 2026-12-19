@@ -36,7 +36,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build PixiJS sandbox
-        run: pnpm run build:demo
+        run: pnpm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

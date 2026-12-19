@@ -1,23 +1,9 @@
 {
-  "name": "@adhir2099/dino-agents",
+  "name": "dino-agents",
   "version": "1.0.0",
+  "private": true,
   "description": "Visual 2D AI Behavior-Tree, Utility-AI, Blackboard Memory & A* Pathfinding Sandbox built with TypeScript and PixiJS v8.",
   "type": "module",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.ts",
-  "exports": {
-    ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
-    }
-  },
-  "files": [
-    "dist",
-    "README.md",
-    "LICENSE"
-  ],
   "keywords": [
     "ai-agents",
     "behavior-tree",
@@ -43,12 +29,10 @@
   },
   "scripts": {
     "dev": "vite",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.core.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "build:lib": "vite build --config vite.lib.config.ts && tsc -p tsconfig.build.json",
-    "build:demo": "vite build",
-    "build": "pnpm run build:lib && pnpm run build:demo",
+    "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {

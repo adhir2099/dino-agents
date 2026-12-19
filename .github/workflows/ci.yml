@@ -27,11 +27,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Typecheck
+      - name: Typecheck app & headless core
         run: pnpm run typecheck
 
       - name: Run unit tests
         run: pnpm test
 
-      - name: Build AI core library & PixiJS sandbox
+      - name: Build PixiJS sandbox
         run: pnpm run build
